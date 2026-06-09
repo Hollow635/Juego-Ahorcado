@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juego del Ahorcado</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <div class="contenedor">
+
+        <h1>🎯 Juego del Ahorcado</h1>
+
+        <div class="fallos">
+            Fallos: <span id="errores">0</span> / 6
+        </div>
+
+        <div class="dibujo" id="ahorcado"></div>
+
+        <div class="palabra" id="palabra"></div>
+
+        <div class="mensaje" id="mensaje"></div>
+
+        <div class="teclado" id="teclado"></div>
+
+        <div class="controles">
+            <button class="control" onclick="reiniciar()">
+                🔄 Volver a intentar
+            </button>
+
+            <button class="control otra" onclick="nuevaPalabra()">
+                🎲 Otra palabra
+            </button>
+        </div>
+
+    </div>
+
+    <div class="escena">
+    <div class="poste"></div>
+    <div class="barra"></div>
+    <div class="cuerda"></div>
+
+    <div id="cabeza" class="parte"></div>
+    <div id="cuerpo" class="parte"></div>
+    <div id="brazoIzq" class="parte"></div>
+    <div id="brazoDer" class="parte"></div>
+    <div id="piernaIzq" class="parte"></div>
+    <div id="piernaDer" class="parte"></div>
+</div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
